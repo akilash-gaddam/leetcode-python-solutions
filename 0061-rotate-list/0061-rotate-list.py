@@ -10,23 +10,26 @@ class Solution(object):
         :type k: int
         :rtype: Optional[ListNode]
         """
-        if not head or head.next is None:
+        if k == 0 or not head or not head.next:
             return head
-        if k==0:
-            return head
-        dummy=ListNode(0,head)
-        temp=dummy.next
-        arr=[]
-        while temp is not None:
-            arr.append(temp)
-            temp=temp.next
-        n=len(arr)
-        k=k%n
-        arr=arr[n-k:]+arr[:n-k]
-        for i in range(n-1):
-            arr[i].next=arr[i+1]
-        arr[-1].next=None
-        return arr[0]     
 
-            
-        
+        l = 1
+        temp = head
+        while temp.next:
+            l += 1
+            temp = temp.next
+
+        k = k % l
+        if k == 0:
+            return head
+
+        fast = head
+        for i in range(l - k - 1):
+            fast = fast.next
+
+        temp1 = fast.next
+        fast.next = None
+        temp.next = head
+        head = temp1
+
+        return head
