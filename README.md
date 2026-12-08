@@ -22,6 +22,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0443-string-compression) |
 | [0709-to-lower-case](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0819-most-common-word) |
@@ -272,6 +273,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1346-check-if-n-and-its-double-exist) |
