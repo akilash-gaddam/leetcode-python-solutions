@@ -126,6 +126,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0033-search-in-rotated-sorted-array) |
@@ -258,6 +259,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -534,6 +536,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0011-container-with-most-water) |
 | [0881-boats-to-save-people](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0881-boats-to-save-people) |
 ## Timsort
 |  |
