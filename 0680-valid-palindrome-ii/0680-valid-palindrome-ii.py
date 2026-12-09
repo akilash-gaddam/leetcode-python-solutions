@@ -4,18 +4,21 @@ class Solution(object):
         :type s: str
         :rtype: bool
         """
-        l = 0
-        r = len(s) - 1
-        a=""
-        while l < r:
-            if s[l] != s[r]:
-                a = s[l+1:r+1]
-                b = s[l:r]
-                if a == a[::-1] or b == b[::-1]:
-                    return True
+        l=0
+        count=0
+        r=len(s)-1
+        while(l<r):
+            if s[l] == s[r]:
+                l+=1
+                r-=1
+            elif s[l]!=s[r]:
+                if s[l:r] == s[l:r][::-1] or s[l+1:r+1] == s[l+1:r+1][::-1]:
+                    count=1
                 else:
-                    return False
-            l += 1
-            r -= 1
-        return True
+                    count=2
+                break
+
+        if count < 2:
+            return True
+        return False
         
