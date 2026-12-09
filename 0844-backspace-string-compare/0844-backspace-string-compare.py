@@ -1,10 +1,5 @@
-class Solution(object):
-    def backspaceCompare(self, s, t):
-        """
-        :type s: str
-        :type t: str
-        :rtype: bool
-        """
+class Solution:
+    def backspaceCompare(self, s: str, t: str) -> bool:
         stacks=[]
         stackp=[]
         for i in s:
@@ -19,4 +14,5 @@ class Solution(object):
             elif i=="#":
                 if len(stackp)>=1:
                     stackp.pop()
-        return  "".join(stacks) == "".join(stackp)       
+        return  stacks==stackp
+        
