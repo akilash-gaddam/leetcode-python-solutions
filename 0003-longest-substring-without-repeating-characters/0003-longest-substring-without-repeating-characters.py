@@ -4,22 +4,15 @@ class Solution(object):
         :type s: str
         :rtype: int
         """
-        dict={}
-        curr=""
-        l1=0
-        l=0
-        for i in s:
-            if i in dict:
-                l1=max(l,l1)
-                dup=curr.index(i)
-                curr=curr[dup+1:]+i
-                dict={}
-                for c in curr:
-                    dict[c]=1
-                l=len(curr)
-            else:
-                dict[i]=1
-                curr+=i
-                l+=1
-        return max(l,l1)
+        c=set()
+        i=0
+        ans=0
+        for r in range(len(s)):
+            while s[r] in c:
+                c.remove(s[i])
+                i+=1
+            c.add(s[r])
+            ans=max(ans,len(c))
+        return ans
+
         
