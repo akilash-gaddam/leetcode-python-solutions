@@ -27,6 +27,7 @@
 | [0709-to-lower-case](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0796-rotate-string) |
 | [0819-most-common-word](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0819-most-common-word) |
+| [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1021-remove-outermost-parentheses](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -45,6 +46,7 @@
 | ------- |
 | [0067-add-binary](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0946-validate-stack-sequences) |
 | [2073-time-needed-to-buy-tickets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -281,6 +283,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0392-is-subsequence](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0443-string-compression) |
+| [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0977-squares-of-a-sorted-array) |
@@ -357,6 +360,7 @@
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
 | [0946-validate-stack-sequences](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0946-validate-stack-sequences) |
 | [1021-remove-outermost-parentheses](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
