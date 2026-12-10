@@ -3,11 +3,11 @@ class Solution:
         l=0
         s=sum(nums[0:k])
         r=k
-        ms=s/k
+        ms=s
         while(r<len(nums)):
             s-=nums[l]
             l+=1
             s+=nums[r]
             r+=1
-            ms=max(s/k,ms)
-        return ms
+            ms=max(s,ms)
+        return ms/k
