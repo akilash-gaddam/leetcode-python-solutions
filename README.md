@@ -381,6 +381,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
@@ -425,6 +426,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0155-min-stack) |
 | [0622-design-circular-queue](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0622-design-circular-queue) |
 | [0706-design-hashmap](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0707-design-linked-list) |
