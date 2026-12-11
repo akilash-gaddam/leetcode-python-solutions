@@ -5,12 +5,19 @@ class Solution(object):
         :type nums2: List[int]
         :rtype: List[int]
         """
-        d=defaultdict(lambda:-1)
-        st=[]
+        stack=[-1]
+        d={}
         for i in nums2:
-            while st and i>st[-1]:
-                d[st.pop()]=i
-            st.append(i)
-        return [d[i] for i in nums1]
+            while stack and stack[-1]<i:
+                l=stack.pop()
+                d[l] = i
+            stack.append(i)
+            
+        
+        arr=[-1]*len(nums1)
+        for i in range(len(nums1)):
+            if nums1[i] in d:
+                arr[i] = d[nums1[i]]
+        return arr
 
         
