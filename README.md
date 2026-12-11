@@ -24,6 +24,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -109,6 +110,7 @@
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0342-power-of-four) |
+| [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -380,6 +382,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
