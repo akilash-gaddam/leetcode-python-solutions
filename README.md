@@ -25,6 +25,7 @@
 | [0389-find-the-difference](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -383,6 +384,7 @@
 | [0224-basic-calculator](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0844-backspace-string-compare) |
@@ -541,6 +543,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Hash Function
@@ -575,6 +578,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0881-boats-to-save-people) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
