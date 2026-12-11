@@ -69,6 +69,7 @@
 | [0067-add-binary](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0224-basic-calculator) |
@@ -147,6 +148,7 @@
 | [0088-merge-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0169-majority-element) |
@@ -375,6 +377,7 @@
 | [0143-reorder-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0496-next-greater-element-i) |
