@@ -1,3 +1,4 @@
+import heapq
 class Solution:
     def topKFrequent(self, nums: list[int], k: int) -> list[int]:
         d={}
@@ -6,6 +7,9 @@ class Solution:
                 d[i]+=1
             else:
                 d[i]=1
-        d=sorted(d,key=lambda x:d[x],reverse=True)
-        return d[:k]
-        
+        l=list((value,key) for key,value in d.items())
+        heapq.heapify_max(l)
+        a=[]
+        for i in range(k):
+            a.append(heapq.heappop_max(l)[1])
+        return a        
