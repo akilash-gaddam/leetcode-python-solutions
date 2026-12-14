@@ -125,6 +125,7 @@
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0268-missing-number) |
@@ -151,6 +152,7 @@
 | [0056-merge-intervals](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0136-single-number) |
@@ -491,6 +493,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Floyd's Cycle Finding Algorithm
