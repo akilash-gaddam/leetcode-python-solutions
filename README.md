@@ -46,6 +46,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3174-clear-digits) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3612-process-string-with-special-operations-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3612-process-string-with-special-operations-i) |
 | [3794-reverse-string-prefix](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3794-reverse-string-prefix) |
 ## Simulation
@@ -133,6 +134,7 @@
 | [0389-find-the-difference](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0645-set-mismatch) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Array
 |  |
 | ------- |
@@ -490,6 +492,7 @@
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
