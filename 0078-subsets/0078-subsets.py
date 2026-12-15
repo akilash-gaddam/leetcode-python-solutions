@@ -1,17 +1,16 @@
 class Solution:
     def subsets(self, nums: list[int]) -> list[list[int]]:
-        arr=[]
-        subarr=[]
-        self.sets(nums,0,arr,subarr)
-        return arr
-
-    def sets(self,nums,index,arr,subarr):
-        if index == len(nums):
-            arr.append(subarr.copy())
-            return
-        subarr.append(nums[index])
-        self.sets(nums,index+1,arr,subarr)
-        subarr.pop()
-        self.sets(nums,index+1,arr,subarr)
-        
+        result=[]
+        def sub(index,curr=None):
+            if curr is None:
+                curr=[]
+            if index==len(nums):
+                result.append(list(curr))
+                return
+            curr.append(nums[index])
+            sub(index+1,curr)
+            curr.pop()
+            sub(index+1,curr)
+        sub(0,[])
+        return result
         
