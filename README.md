@@ -465,6 +465,7 @@
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -490,6 +491,7 @@
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Backtracking
 |  |
 | ------- |
