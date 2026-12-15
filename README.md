@@ -466,6 +466,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
@@ -480,6 +481,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -493,6 +495,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0222-count-complete-tree-nodes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0222-count-complete-tree-nodes) |
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
+| [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
@@ -623,4 +626,8 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0295-find-median-from-data-stream) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
