@@ -4,18 +4,29 @@
 #         self.val = val
 #         self.left = left
 #         self.right = right
+from collections import deque
 class Solution:
     def minDepth(self, root: TreeNode | None) -> int:
-        if root is None:
+        queue=deque()
+        queue.append(root)
+        level=0
+        if not root:
             return 0
-        if root.right is None and root.left is None:
-            return 1
-        left=self.minDepth(root.left)
-        right=self.minDepth(root.right)
-        if root.left is None:
-            return 1+right
-        if root.right is None:
-            return 1+left
-        return 1+min(left,right)
-        
+
+
+
+        while queue:
+            level+=1
+            n=len(queue)
+            for i in range(n):
+                node=queue.popleft()
+                if node.left is None and node.right is None:
+                    return level
+                if node.left is not None:
+                    queue.append(node.left)
+                if node.right is not None:
+                    queue.append(node.right)
+
+            
+
         
