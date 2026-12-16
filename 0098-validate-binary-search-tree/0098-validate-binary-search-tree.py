@@ -6,13 +6,16 @@
 #         self.right = right
 class Solution:
     def isValidBST(self, root: TreeNode | None) -> bool:
-        return self.check(root,None,None)
-    def check(self,root,minNode:None,maxNode:None):
+        arr=[]
+        self.inorder(root,arr)
+        for i in range(len(arr)-1):
+            if arr[i] >= arr[i+1]:
+                return False
+        return True
+    def inorder(self,root,arr):
         if root is None:
-            return True
-        if minNode and root.val <= minNode.val:
-            return False
-        if maxNode and root.val >= maxNode.val:
-            return False
-        return self.check(root.left,minNode,root) and self.check(root.right,root,maxNode)
-        
+            return None
+        self.inorder(root.left,arr)
+        arr.append(root.val)
+        self.inorder(root.right,arr)
+          
