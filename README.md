@@ -473,6 +473,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0938-range-sum-of-bst) |
+| [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
@@ -490,6 +491,7 @@
 | [0257-binary-tree-paths](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0938-range-sum-of-bst) |
+| [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -510,6 +512,7 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0938-range-sum-of-bst) |
+| [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2236-root-equals-sum-of-children) |
 ## Backtracking
 |  |
@@ -585,6 +588,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
 ## Bracket Sequences
 |  |
 | ------- |
