@@ -498,6 +498,7 @@
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
 | [0938-range-sum-of-bst](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -600,6 +601,7 @@
 | [0404-sum-of-left-leaves](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
 | [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -628,6 +630,7 @@
 | ------- |
 | [0997-find-the-town-judge](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1791-find-center-of-star-graph) |
+| [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Matrix
 |  |
@@ -662,4 +665,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
