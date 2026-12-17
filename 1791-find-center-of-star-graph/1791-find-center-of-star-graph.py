@@ -1,13 +1,12 @@
-class Solution(object):
-    def findCenter(self, edges):
-        """
-        :type edges: List[List[int]]
-        :rtype: int
-        """
-        if edges[0][0] == edges[1][0]:
-            return edges[0][0]
-        elif edges[0][0] == edges[1][1]:
-            return edges[0][0]
-        return edges[0][1]
-        
+class Solution:
+    def findCenter(self, edges: list[list[int]]) -> int:
+        d={}
+        for i in range(1,len(edges)+2):
+            d[i]=[]
+        for i in edges:
+            d[i[0]].append(i[1])
+            d[i[1]].append(i[0])
+        for i,j in d.items():
+            if len(j) == len(edges):
+                return i
         
