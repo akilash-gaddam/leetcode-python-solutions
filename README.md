@@ -205,6 +205,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2404-most-frequent-even-element](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2404-most-frequent-even-element) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [2923-find-champion-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2923-find-champion-i) |
 | [3693-climbing-stairs-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3693-climbing-stairs-ii) |
 | [3731-find-missing-elements](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3731-find-missing-elements) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -641,6 +642,7 @@
 ## Matrix
 |  |
 | ------- |
+| [2923-find-champion-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2923-find-champion-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Quicksort
 |  |
