@@ -636,6 +636,7 @@
 | ------- |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0997-find-the-town-judge) |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
@@ -677,4 +678,8 @@
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 <!---LeetCode Topics End-->
