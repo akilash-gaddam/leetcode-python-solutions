@@ -465,6 +465,7 @@
 | [0622-design-circular-queue](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0622-design-circular-queue) |
 | [0706-design-hashmap](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0707-design-linked-list) |
+| [0933-number-of-recent-calls](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0933-number-of-recent-calls) |
 ## Tree
 |  |
 | ------- |
@@ -572,6 +573,7 @@
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0622-design-circular-queue) |
+| [0933-number-of-recent-calls](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0933-number-of-recent-calls) |
 | [2073-time-needed-to-buy-tickets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -682,6 +684,7 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0295-find-median-from-data-stream) |
+| [0933-number-of-recent-calls](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0933-number-of-recent-calls) |
 ## DP on Trees
 |  |
 | ------- |
