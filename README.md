@@ -512,6 +512,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0938-range-sum-of-bst](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0938-range-sum-of-bst) |
 | [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
@@ -622,6 +623,7 @@
 | [0404-sum-of-left-leaves](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1971-find-if-path-exists-in-graph) |
@@ -654,6 +656,7 @@
 | [0207-course-schedule](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
@@ -718,4 +721,13 @@
 | ------- |
 | [0207-course-schedule](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0210-course-schedule-ii) |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
+## Kosaraju's Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
+## Tarjan's SCC Algorithm
+|  |
+| ------- |
+| [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 <!---LeetCode Topics End-->
