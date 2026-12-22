@@ -172,6 +172,7 @@
 | [0217-contains-duplicate](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0287-find-the-duplicate-number) |
@@ -370,6 +371,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0451-sort-characters-by-frequency) |
@@ -570,6 +572,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0904-fruit-into-baskets) |
@@ -578,6 +581,7 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0933-number-of-recent-calls) |
@@ -747,4 +751,12 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
