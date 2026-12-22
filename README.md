@@ -373,6 +373,7 @@
 | [0295-find-median-from-data-stream](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
 | [0912-sort-an-array](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0912-sort-an-array) |
 | [0973-k-closest-points-to-origin](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
@@ -513,6 +514,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0851-loud-and-rich](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0851-loud-and-rich) |
@@ -625,6 +627,7 @@
 | [0404-sum-of-left-leaves](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
 | [0617-merge-two-binary-trees](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0617-merge-two-binary-trees) |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0965-univalued-binary-tree) |
@@ -658,6 +661,7 @@
 | [0207-course-schedule](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
 | [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0841-keys-and-rooms) |
 | [0851-loud-and-rich](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0851-loud-and-rich) |
@@ -735,4 +739,12 @@
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0802-find-eventual-safe-states) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
