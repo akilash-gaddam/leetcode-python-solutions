@@ -763,4 +763,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0239-sliding-window-maximum) |
+## Database
+|  |
+| ------- |
+| [0596-classes-with-at-least-5-students](https://github.com/akilash-gaddam/leetcode-python-solutions/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
